@@ -1,4 +1,5 @@
-# Swarm Robotics Hackathon – README
+# Swarm Robotics Hackathon - E yantra IIT Bombay
+
 
 This README summarizes all tasks completed during the Swarm Robotics Hackathon, covering setup, perception, homography, crate detection, pose estimation, robot control, and multi‑agent coordination.
 
